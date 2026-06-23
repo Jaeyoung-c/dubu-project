@@ -1,0 +1,34 @@
+# 1. 의존성 폴더
+node_modules/
+/node_modules
+*/node_modules
+
+# 2. 빌드 및 컴파일러 아티팩트
+backend/dist/
+frontend/.next/
+frontend/out/
+.pnpm-store/
+
+# 3. 환경 변수
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+frontend/.env
+
+# 4. 운영체제 및 에디터 시스템 파일
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+.Desktop
+.vcls/
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp

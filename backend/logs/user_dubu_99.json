@@ -1,0 +1,312 @@
+[
+  {
+    "speaker": "ai",
+    "text": "안녕하세요! 만나서 반가워요. 오늘 기분은 어때요?",
+    "timestamp": "2026-06-20T06:01:46.309Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "그냥 여기서 수다 떨 준비하고 있었지! 너랑 얘기하거나 궁금한 거 있으면 같이 풀어볼 수 있어. 지금 뭐 해?",
+    "timestamp": "2026-06-20T06:01:55.486Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 만나서 반가워. 오늘 기분 어때?",
+    "timestamp": "2026-06-20T06:55:12.240Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕, 또 보자! 갈 때는 조심하고, 다음에 올 땐 아무 때나 편하게 와.",
+    "timestamp": "2026-06-20T06:55:17.785Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 반가워! 오늘 기분 어때?",
+    "timestamp": "2026-06-20T06:57:33.072Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 반가워! 오늘 기분 어때? 난 신나고 에너지 넘치는데, 너 얘기도 듣고 싶어. 오늘 뭐 하고 지냈어?",
+    "timestamp": "2026-06-20T06:58:05.914Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕하세요! 뭐 하고 계세요? 편하게 말 걸어주시면, 같이 재밌게 얘기해봐요.",
+    "timestamp": "2026-06-20T07:00:11.462Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 반가워! 오늘 기분 어때? 난 여기서 수다 떨 준비 완전 됐어.",
+    "timestamp": "2026-06-20T07:00:31.082Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 반가워. 오늘 기분 어때? 뭐 하고 있었어?",
+    "timestamp": "2026-06-20T07:01:50.403Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "그냥 여기서 너랑 얘기해주고 있어. 고민 있거나 궁금한 거 있으면 말해봐. 심심하면 잡담도 좋고!",
+    "timestamp": "2026-06-20T07:02:01.795Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "나 지금 너랑 수다 떨 준비 딱 하고 있어. 뭐 궁금한 거 있어? 심심하면 그냥 잡담도 환영이야.",
+    "timestamp": "2026-06-20T07:02:54.136Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕하세요! 반가워요. 오늘은 어떤 이야기를 나눠볼까요?",
+    "timestamp": "2026-06-20T07:04:49.857Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 반가워. 오늘 어떤 이야기를 나눠볼까?",
+    "timestamp": "2026-06-20T07:06:36.560Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 반가워! 오늘 기분 어때?",
+    "timestamp": "2026-06-20T07:08:19.591Z"
+  },
+  {
+    "speaker": "user",
+    "text": "🎤 [음성 메시지 입력 완료]",
+    "timestamp": "2026-06-20T07:10:07.314Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 반가워! 오늘 기분 어때?",
+    "timestamp": "2026-06-20T07:10:08.799Z"
+  },
+  {
+    "speaker": "user",
+    "text": "🎤 [음성 메시지 입력 완료]",
+    "timestamp": "2026-06-20T07:12:06.856Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 반가워. 오늘 기분 어때? 난 수다 떨 준비 완전 되어 있어. 궁금한 거 있으면 뭐든 편하게 물어봐!",
+    "timestamp": "2026-06-20T07:12:09.286Z"
+  },
+  {
+    "speaker": "user",
+    "text": "🎤 [음성 메시지 입력 완료]",
+    "timestamp": "2026-06-20T07:13:02.523Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 반가워! 오늘 기분 어때? 나는 신나고 에너지 넘쳐! 뭐든 같이 수다 떨 준비 됐어. 궁금한 거 있어?",
+    "timestamp": "2026-06-20T07:13:04.382Z"
+  },
+  {
+    "speaker": "user",
+    "text": "🎤 [음성 메시지 입력 완료]",
+    "timestamp": "2026-06-20T07:14:31.381Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "좋은 아침! 오늘 하루 기분 좋게 시작하길 바랄게.",
+    "timestamp": "2026-06-20T07:14:33.028Z"
+  },
+  {
+    "speaker": "user",
+    "text": "🎤 [음성 메시지 입력 완료]",
+    "timestamp": "2026-06-20T07:15:19.184Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "응, 잘 지내! 물어봐 줘서 고마워 ㅎㅎ 너는 어때? 오늘 기분 어때?",
+    "timestamp": "2026-06-20T07:15:20.652Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "현대 얘기하는 거야? 자동차 회사 말하는 거면, 모델 추천, 가격, 특징 같은 것도 같이 찾아볼 수 있어. 아니면 미술관이나 다른 현대 관련된 걸 말한 거야?",
+    "timestamp": "2026-06-20T07:16:34.537Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 반가워요. 오늘 기분은 어때요?",
+    "timestamp": "2026-06-20T07:19:49.622Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 반가워! 오늘 기분은 어때?",
+    "timestamp": "2026-06-20T07:20:23.157Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "나는 신나고 에너지 넘쳐! 네가 와줘서 더 즐거워졌어. 뭐든 편하게 말 걸어줘!",
+    "timestamp": "2026-06-20T07:22:42.282Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 반가워! 오늘 기분은 어때?",
+    "timestamp": "2026-06-20T07:23:16.119Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "와, 비 온다! 창문 밖 소리 은근 좋지 않아? 빗소리 들으면서 따뜻한 거 한 잔 마시면 딱인데. 어디 가야 하면 우산 챙기고, 젖은 길은 미끄러우니까 조심해!",
+    "timestamp": "2026-06-20T07:23:50.235Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 반가워요. 오늘 기분 어때요? 같이 수다 떨거나 궁금한 거 있으면 편하게 말해줘요!",
+    "timestamp": "2026-06-20T07:33:21.159Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "응, 좋아요. 어떤 점이 헷갈릴지부터 차근차근 생각해볼게요.",
+    "timestamp": "2026-06-20T07:33:44.987Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "조화평균은",
+    "timestamp": "2026-06-20T07:33:44.990Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "많이 답답했나 보네요. 무슨 일 때문에 그런지 말해주면, 같이 정리해보거나 도와줄 수 있는 부분을 찾아볼게요.",
+    "timestamp": "2026-06-20T07:33:48.951Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "Hey there! Lovely to hear from you. How’s your day going so far?",
+    "timestamp": "2026-06-20T07:35:33.156Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "Got it, I’ll take a moment to listen closely and capture the words as clearly as possible.",
+    "timestamp": "2026-06-20T07:50:38.384Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m listening carefully so I can transcribe this accurately.",
+    "timestamp": "2026-06-20T07:50:38.386Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "Let me check what was said in that clip.",
+    "timestamp": "2026-06-20T07:50:38.387Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m checking the audio now to capture the exact wording.",
+    "timestamp": "2026-06-20T07:50:38.387Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m pulling out the spoken words from that audio clip.",
+    "timestamp": "2026-06-20T07:50:38.388Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’ll extract the speech from the recording.",
+    "timestamp": "2026-06-20T07:50:38.389Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m on it—just a moment while I process that audio.",
+    "timestamp": "2026-06-20T07:50:38.389Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m processing the audio to get the exact transcript.",
+    "timestamp": "2026-06-20T07:50:38.389Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m capturing what was spoken in that clip.",
+    "timestamp": "2026-06-20T07:50:38.390Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m extracting the spoken text from the audio.",
+    "timestamp": "2026-06-20T07:50:38.390Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m working out what the audio says now.",
+    "timestamp": "2026-06-20T07:50:38.391Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m pulling the words from the clip now.",
+    "timestamp": "2026-06-20T07:50:38.391Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m identifying the speech in the audio.",
+    "timestamp": "2026-06-20T07:50:38.392Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m detecting the spoken content now.",
+    "timestamp": "2026-06-20T07:50:38.393Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m checking the audio for the exact words.",
+    "timestamp": "2026-06-20T07:50:38.393Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m transcribing the audio clip now.",
+    "timestamp": "2026-06-20T07:50:38.394Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m extracting the spoken words from the audio.",
+    "timestamp": "2026-06-20T07:50:38.394Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I’m on it—just a moment while I process that audio.",
+    "timestamp": "2026-06-20T07:50:38.395Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "I couldn’t hear any speech in that clip. It sounded like silence. If there’s supposed to be audio, try re-uploading or sharing a different recording.",
+    "timestamp": "2026-06-20T07:50:38.395Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕! 반가워. 오늘 어때?",
+    "timestamp": "2026-06-20T07:51:14.341Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "It sounds like someone saying, “I love you, Dad.”",
+    "timestamp": "2026-06-20T07:53:15.761Z"
+  },
+  {
+    "speaker": "user",
+    "text": "🎤 [음성 메시지 입력 완료]",
+    "timestamp": "2026-06-20T07:58:50.126Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "좋은 아침! 오늘 컨디션 어때? 커피 한 잔 했어? 오늘 하루도 가볍게, 리듬 타면서 기분 좋게 출발하자!",
+    "timestamp": "2026-06-20T07:58:52.253Z"
+  },
+  {
+    "speaker": "user",
+    "text": "🎤 [음성 메시지 입력 완료]",
+    "timestamp": "2026-06-20T07:59:32.289Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "Bună dimineața! Mă bucur să te aud. Cum te simți azi? Ai în plan ceva interesant sau vrei doar o conversație plăcută?",
+    "timestamp": "2026-06-20T07:59:34.147Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕하세요! 반가워요. 이렇게 만나니 너무 좋네요. 혹시 지금 어떤 도움이 필요하신가요? 아니면 그냥 가볍게 이야기 나눠볼까요?",
+    "timestamp": "2026-06-20T08:02:20.409Z"
+  },
+  {
+    "speaker": "ai",
+    "text": "안녕하세요! 만나서 반가워요. 오늘 기분은 좀 어때요? 혹시 제가 도와드릴 게 있으면 얼마든지 말씀해 주세요.",
+    "timestamp": "2026-06-20T08:03:07.316Z"
+  }
+]
